@@ -1,7 +1,11 @@
 # Team Member 
-Win Min OO 
+Win Min OO - 497347x
 
-Shan de liva 
+Bulathge Madushanka - 100025304
+
+Blake Howe - 10059651
+
+# Program of the Game 
 
 
 
