@@ -10,3 +10,11 @@ Feel free to browse through our pages
 [List of errors](https://github.com/blakehowe/Battleships/wiki/List-of-errors)
 
 [List of game files and resources](https://github.com/blakehowe/Battleships/wiki/List-of-game-files-and-resources)
+
+[Overview](https://github.com/blakehowe/Battleships/wiki/Overview-of-the-gameplay.)
+
+[Team and Title Details](https://github.com/blakehowe/Battleships/wiki/Team-and-Title-Details)
+
+[Unused files](https://github.com/blakehowe/Battleships/wiki/Unused-or-not-needed-files)
+
+[User Interface](https://github.com/blakehowe/Battleships/wiki/User-Interface)
