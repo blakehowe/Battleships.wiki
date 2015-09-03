@@ -109,7 +109,7 @@ EndingGameController.vb:
 It is responsible for managing the interactions at the end of a game. It calls the HighScoreControler based on input. It draws the loser or winner.
 
 
-HighScoreControler.vb:
+HighScoreController.vb:
 
 
 It saves high scores in a text file. It loads previous high scores, draws a new high score and add player name with high scores.
