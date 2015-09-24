@@ -3,7 +3,8 @@ Models:
 It is the folder that contains all the classes that are used in the controllers. We first describe the models in the game:
 
 
-AIHardPlayer.vb: 
+AIHardPlayer.vb:
+ 
 
 
 it is a type of player. This AI will know directions of ships  when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
